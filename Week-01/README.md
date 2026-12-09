@@ -12,6 +12,7 @@
 
 - [01-http-and-rest.md](01-http-and-rest.md): requests, responses, status codes, REST design
 - [02-auth.md](02-auth.md): API keys, OAuth2, SSO, and how they differ
+- [03-http-experiments.md](03-http-experiments.md): seven predict-then-run experiments on HTTP and REST
 - [api/](api/): the build
 
 ## Theory (3h)
