@@ -21,5 +21,6 @@ A personal learning workspace for a 12-month Forward Deployed Engineer (FDE) pla
 - Weekly rhythm from the plan: theory notes end with a 5-line summary in the user's own words; the Explain hour is a recorded out-loud explanation for a non-technical customer (note where the recording is); the Review hour logs what broke, what to change, open questions.
 - Phase Gates are pass/fail. Do not tick a Gate in `PROGRESS.md` until its condition is actually met.
 - Explanations for the user follow a pattern: concept, concrete examples, comparison table, quick self-test with collapsed answers.
+- Language: builds are Node.js with TypeScript (Fastify, zod, vitest) unless the user says otherwise. Interview-prep coding in Phase 6 is Python, per the plan.
 - Commit code every practice session (the plan's rule). Do not commit unless the user asks.
 - The plan's book and doc references were not verified for current editions or links. Check before citing.

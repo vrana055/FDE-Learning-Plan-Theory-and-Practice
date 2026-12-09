@@ -5,8 +5,8 @@ Plan: [FDE Learning Plan Theory and Practice.md](FDE%20Learning%20Plan%20Theory%
 ## Resume here
 
 **Current phase:** 1 (Months 1-2: Engineering foundations)
-**Current week:** 1 (not started)
-**Next step:** Pick this week's slice of theory and practice, then create `Week-01/`.
+**Current week:** 1 (HTTP, REST, auth)
+**Next step:** Read the Week 1 notes, run the `curl` examples and experiments in `Week-01/api/`, then fill in the 5-line summary and end-of-week check.
 **Last updated:** 2026-12-08
 
 To resume, tell Claude: "Resume from PROGRESS.md".
@@ -27,10 +27,20 @@ Each week is tracked as:
 - [ ] Review (1h): what broke, what I'd change, open questions
 - Surprised me:
 
-## Phase 1: Months 1-2, Engineering foundations [ ]
+## Phase 1: Months 1-2, Engineering foundations [~]
+
+### Week 1: HTTP, REST, auth [~]
+- [x] Notes written: [HTTP and REST](Week-01/01-http-and-rest.md), [auth](Week-01/02-auth.md)
+- [ ] Theory (3h): notes read, 5-line summary written
+- [x] Build scaffolded: [tickets API](Week-01/api/) in Node/TypeScript (Fastify) with API-key auth, 6 tests passing
+- [ ] Practice (5h): run the service, do the experiments, commit
+- [ ] Explain (1h): recorded
+- [ ] Review (1h): logged
+- [ ] End-of-week check answered
+- Surprised me:
 
 Theory
-- [ ] HTTP, REST, auth (OAuth2, API keys, SSO)
+- [~] HTTP, REST, auth (OAuth2, API keys, SSO): Week 1
 - [ ] Relational data modeling, indexes, transactions
 - [ ] Distributed systems basics: retries, idempotency, queues, failure modes
 - [ ] Docker and cloud fundamentals
@@ -128,3 +138,5 @@ Practice
 | Date | Week | What happened |
 |---|---|---|
 | 2026-12-08 | 0 | Set up repo structure (CLAUDE.md, PROGRESS.md, README.md) modeled on AI-Developer-Learning-Plan. |
+| 2026-12-08 | 1 | Wrote Week 1 notes (HTTP/REST, auth) and the tickets API build with tests (6 passing). Nothing run by the user yet. |
+| 2026-12-08 | 1 | Switched the Week 1 build from Python/FastAPI to Node/TypeScript/Fastify. Tests, typecheck and curl checks pass. |
